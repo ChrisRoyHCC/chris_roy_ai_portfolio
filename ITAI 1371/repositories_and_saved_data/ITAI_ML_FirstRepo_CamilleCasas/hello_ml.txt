@@ -1,0 +1,5 @@
+This is my first GitHub file for the Classic Machine Learning course.
+Hello from Min Ma Kha
+Hello from Camille Casas
+Hello from Chris Roy
+Hello from Chris Roy(I used contributer changes instead of fork this time)
